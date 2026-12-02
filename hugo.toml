@@ -1,0 +1,3 @@
+baseURL = "/"
+title = "Git connect smoke"
+disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
